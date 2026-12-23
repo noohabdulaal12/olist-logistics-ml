@@ -1,0 +1,9 @@
+duckdb
+polars
+pyarrow
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+matplotlib
